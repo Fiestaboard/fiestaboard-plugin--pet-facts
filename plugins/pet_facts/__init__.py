@@ -35,7 +35,7 @@ class PetFactsPlugin(PluginBase):
                 )
                 response.raise_for_status()
                 data = response.json()
-                fact = str(data.get("fact", ""))[:22]
+                fact = str(data.get("fact", ""))
             else:
                 response = requests.get(
                     "https://dogapi.dog/api/v2/facts",
@@ -46,7 +46,7 @@ class PetFactsPlugin(PluginBase):
                 data = response.json()
                 facts = data.get("data", [])
                 if facts:
-                    fact = str(facts[0].get("attributes", {}).get("body", ""))[:22]
+                    fact = str(facts[0].get("attributes", {}).get("body", ""))
                 else:
                     fact = "Dogs are loyal companions."
 
