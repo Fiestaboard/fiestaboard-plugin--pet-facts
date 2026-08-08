@@ -83,9 +83,9 @@
     {
       "device_type": "note",
       "rows": [
-        "cat FACT",
-        "Cats sleep",
-        "12-16 hours"
+        "{64}{64} PET FACTS",
+        "CATS SLEEP",
+        "12-16 HOURS"
       ]
     }
   ],
