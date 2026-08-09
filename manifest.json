@@ -69,6 +69,26 @@
       "primary": true
     }
   ],
+  "teaser": "CATS SLEEP 16H",
+  "previews": [
+    {
+      "device_type": "flagship",
+      "rows": [
+        "      Pet Facts",
+        "",
+        "cat fact:",
+        "Cats sleep 12-16 hours"
+      ]
+    },
+    {
+      "device_type": "note",
+      "rows": [
+        "{64}{64} PET FACTS",
+        "CATS SLEEP",
+        "12-16 HOURS"
+      ]
+    }
+  ],
   "api_docs": "https://catfact.ninja/",
   "demo": {
     "flagship": {
